@@ -24,18 +24,6 @@ The text is converted into numerical vectors using TF-IDF.
 Cosine similarity is calculated between document vectors.
 If similarity is above 70%, plagiarism is detected.
 
-##Project Structure
-
-Plagiarism-checker-Python-master/
-│
-├── app.py
-├── fatma.txt
-├── john.txt
-├── juma.txt
-├── requirements.txt
-├── README.md
-└── pictures/
-
 ##Installation
 
 Open terminal in the project folder and run:
